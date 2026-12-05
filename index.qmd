@@ -30,18 +30,20 @@ Penulis
 
 ![Foto Angelina Andrea Ananda](https://avatars.githubusercontent.com/u/335057620?v=4){.author-portrait width=1.5in fig-align="right" fig-pos="H"}
 
-**[Angelina Andrea Ananda](https://avatars.githubusercontent.com/u/335057620?v=4)** bekerja sebagai Dosen di Prodi Sains Data Institut Teknologi Sains Bandung. Beliau adalah meraih gelar Magister-nya dari Departemen Matematika Terapan (Applied Mathematics) National Sun Yat Sen University, Taiwan. Selain mengajar beliau juga pernah bekerja sebagai **Data Scientist Freelance** di perusahaan-perusahaan ternama seperti [JNE](https://www.jne.co.id/id/beranda), [Samora Group](https://www.samoragroup.co.id/home/en), [Pertamina](https://www.pertamina.com/), dan saat ini masih aktif sebagai **Data Scientist Freelance** di [PT. Green City Traffic](PT. Green City Traffic). Beliau memiliki antusiasme khusus dalam mengerjakan proyek (mengajar) Big Data Analytics, Machine Learning, Optimisasi, dan Analisis Time Series di bidang keuangan dan investasi. Keahlian utama yang dimilikinya adalah bahasa pemrograman Statistik seperti R Studio dan Python. Beliau juga sudah terbiasa dalam mengaplikasikan sistem basis data MySQL/NoSQL untuk manajemen data, serta mahir dalam menggunakan tools Big Data seperti Spark dan Hadoop. Beberapa project beliau dapat dilihat di link berikut: [Rpubs](https://rpubs.com/dsciencelabs), [Github](https://github.com/dsciencelabs), [Website](https://dsciencelabs.github.io/web/index.html), dan [Kaggle](https://www.kaggle.com/baktisiregar/code). 
+**[Angelina Andrea Ananda](https://avatars.githubusercontent.com/u/335057620?v=4)** mahasiswa Program Studi Sains Data di Institut Teknologi Sains Bandung (ITSB). Saya memiliki minat besar pada Big Data Analytics, Machine Learning, dan Analisis Time Series (khususnya di bidang keuangan dan investasi). Memiliki keterampilan dalam penggunaan Python, R Studio, MySQL/NoSQL, serta tools Big Data seperti Spark dan Hadoop. Bersemangat untuk terus mengembangkan diri dan berkontribusi melalui proyek-proyek berbasis data. 
 
 
 ## Ucapan Terima Kasih 
 
-Proses penulisan Tempate eBook ini tidak terlepas dari dukungan berbagai pihak. Saya ingin mengucapkan terima kasih kepada:
+Proses penulisan Template eBook ini tidak terlepas dari dukungan berbagai pihak. Saya ingin mengucapkan terima kasih kepada:
 
 * **Keluarga** yang selalu memberikan dukungan moral dan semangat tanpa henti.
+* **Zera**, yang selalu hadir sebagai sandaran, memberikan dukungan penuh, serta dengan sabar membantu dan membimbing saya di setiap langkah dalam perkuliahan ini.
+* **Arum, Erin, Fadli, dan Wahyu**, selaku teman-teman seperjuangan yang selalu setia menemani, berbagi tawa, dan memberi dukungan selama masa perkuliahan hingga terselesaikannya karya ini.
 * **Rekan-rekan dan Kolaborator** yang telah memberikan masukan, saran, dan kritik yang konstruktif.
-* Institusi dan Organisasi, Khususnya **[ITSB](https://itsb.ac.id/)** yang telah menyediakan sumber daya dan fasilitas yang diperlukan selama proses penelitian dan penulisan.
+* **Institusi dan Organisasi**, khususnya **[ITSB](https://itsb.ac.id/)**, yang telah menyediakan sumber daya dan fasilitas yang diperlukan selama proses penelitian dan penulisan.
 
-Saya berharap Template eBook ini dapat menjadi referensi yang bermanfaat dan memberikan inspirasi serta pengetahuan baru bagi pembaca. Semoga Ebook ini dapat memenuhi ekspektasi dan kebutuhan para pembaca dan semoga ilmu yang disampaikan dapat bermanfaat bagi semua.
+Saya berharap Template eBook ini dapat menjadi referensi yang bermanfaat dan memberikan inspirasi serta pengetahuan baru bagi pembaca. Semoga eBook ini dapat memenuhi ekspektasi dan kebutuhan para pembaca dan semoga ilmu yang disampaikan dapat bermanfaat bagi semua.
 
 
 ## Masukan & Saran 
