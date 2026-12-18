@@ -360,7 +360,7 @@ window.Quarto = {
 <span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">N =</span> N, <span class="at">mu =</span> <span class="fu">round</span>(mu, <span class="dv">3</span>), <span class="at">sigma =</span> <span class="fu">round</span>(sigma, <span class="dv">3</span>))</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>        N        mu     sigma 
-20000.000     5.006     3.565 </code></pre>
+20000.000     4.957     3.526 </code></pre>
 </div>
 </div>
 <div class="cell">
@@ -443,13 +443,13 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: left;">Mean distribusi sampling</td>
-<td style="text-align: right;">5.0059</td>
-<td style="text-align: right;">5.0060</td>
+<td style="text-align: right;">4.9574</td>
+<td style="text-align: right;">4.9557</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">SD distribusi sampling (SE)</td>
-<td style="text-align: right;">0.5636</td>
-<td style="text-align: right;">0.5649</td>
+<td style="text-align: right;">0.5574</td>
+<td style="text-align: right;">0.5588</td>
 </tr>
 </tbody>
 </table>
@@ -563,11 +563,11 @@ window.Quarto = {
 <span id="cb10-6"><a href="#cb10-6" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(<span class="fu">skew</span>(<span class="fu">replicate</span>(<span class="dv">5000</span>, <span class="fu">mean</span>(<span class="fu">sample</span>(populasi, nn)))), <span class="dv">3</span>)))</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>    n Kemencengan_xbar
-1   2            1.084
-2   5            0.649
-3  10            0.469
-4  30            0.278
-5 100            0.213</code></pre>
+1   2            1.040
+2   5            0.652
+3  10            0.465
+4  30            0.300
+5 100            0.153</code></pre>
 </div>
 </div>
 <p>Kemencengan distribusi ̄x menyusut kira-kira sebanding dengan 1/√n.</p>
@@ -585,14 +585,14 @@ window.Quarto = {
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a><span class="at">Peluang_simulasi =</span> <span class="fu">round</span>(<span class="fu">mean</span>(banyak_rata <span class="sc">&gt;</span> <span class="fl">5.5</span>), <span class="dv">4</span>))</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>              SE                z      Peluang_CLT Peluang_simulasi 
-          0.5636           0.8770           0.1903           0.1851 </code></pre>
+          0.5574           0.9730           0.1652           0.1604 </code></pre>
 </div>
 </div>
 <p>Perbandingan: peluang <strong>seorang</strong> mahasiswa (bukan rata-rata 40 orang) memiliki waktu layar di atas 5,5 jam jauh lebih besar:</p>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">mean</span>(populasi <span class="sc">&gt;</span> <span class="fl">5.5</span>)</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 0.3535</code></pre>
+<pre><code>[1] 0.3483</code></pre>
 </div>
 </div>
 <p>Individu sangat bervariasi, tetapi <strong>rata-rata</strong> dari banyak individu jauh lebih stabil.</p>
@@ -704,7 +704,7 @@ window.Quarto = {
 <span id="cb18-9"><a href="#cb18-9" aria-hidden="true" tabindex="-1"></a><span class="fu">round</span>(sigma, <span class="dv">2</span>), <span class="st">", SE mengecil"</span>))</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <table class="caption-top table table-sm table-striped small">
-<caption>Rata-rata dari 2.000 sampel per n: SD stabil di sekitar sigma = 3.56, SE mengecil</caption>
+<caption>Rata-rata dari 2.000 sampel per n: SD stabil di sekitar sigma = 3.53, SE mengecil</caption>
 <thead>
 <tr class="header">
 <th style="text-align: right;">n</th>
@@ -715,23 +715,23 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">10</td>
-<td style="text-align: right;">3.368</td>
-<td style="text-align: right;">1.065</td>
+<td style="text-align: right;">3.326</td>
+<td style="text-align: right;">1.052</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">40</td>
-<td style="text-align: right;">3.522</td>
-<td style="text-align: right;">0.557</td>
+<td style="text-align: right;">3.481</td>
+<td style="text-align: right;">0.550</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">160</td>
-<td style="text-align: right;">3.544</td>
-<td style="text-align: right;">0.280</td>
+<td style="text-align: right;">3.514</td>
+<td style="text-align: right;">0.278</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">640</td>
-<td style="text-align: right;">3.561</td>
-<td style="text-align: right;">0.141</td>
+<td style="text-align: right;">3.521</td>
+<td style="text-align: right;">0.139</td>
 </tr>
 </tbody>
 </table>
@@ -886,13 +886,13 @@ window.Quarto = {
 <span id="cb25-8"><a href="#cb25-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">Bawah =</span> <span class="fu">round</span>(xbar <span class="sc">-</span> moe, <span class="dv">3</span>), <span class="at">Atas =</span> <span class="fu">round</span>(xbar <span class="sc">+</span> moe, <span class="dv">3</span>))</span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>       n    x_bar        s       SE t_kritis      MoE    Bawah     Atas 
-  40.000    5.967    4.774    0.755    2.023    1.527    4.440    7.493 </code></pre>
+  40.000    5.912    3.852    0.609    2.023    1.232    4.680    7.144 </code></pre>
 </div>
 </div>
 <div class="cell">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb27"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb27-1"><a href="#cb27-1" aria-hidden="true" tabindex="-1"></a><span class="fu">t.test</span>(satu_sampel, <span class="at">conf.level =</span> <span class="fl">0.95</span>)<span class="sc">$</span>conf.int <span class="co"># fungsi bawaan R, hasil sama</span></span></code></pre></div><button title="Salin ke Papan Klip" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>[1] 4.440022 7.493478
+<pre><code>[1] 4.680009 7.143991
 attr(,"conf.level")
 [1] 0.95</code></pre>
 </div>

@@ -464,7 +464,7 @@ yang sengaja dipilih jauh dari lonceng.
 
 \begin{verbatim}
         N        mu     sigma 
-20000.000     4.986     3.539 
+20000.000     5.042     3.598 
 \end{verbatim}
 
 \begin{Shaded}
@@ -550,8 +550,8 @@ Besaran & Teori & Simulasi\_10000\_sampel \\
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-Mean distribusi sampling & 4.9864 & 4.9889 \\
-SD distribusi sampling (SE) & 0.5595 & 0.5633 \\
+Mean distribusi sampling & 5.0420 & 5.0452 \\
+SD distribusi sampling (SE) & 0.5688 & 0.5708 \\
 \end{longtable}
 
 Hasil simulasi hampir persis sama dengan teori.
@@ -680,11 +680,11 @@ Sangat menceng atau banyak outlier & Bisa jauh lebih dari 30 \\
 
 \begin{verbatim}
     n Kemencengan_xbar
-1   2            1.174
-2   5            0.673
-3  10            0.445
-4  30            0.225
-5 100            0.085
+1   2            1.001
+2   5            0.598
+3  10            0.459
+4  30            0.253
+5 100            0.081
 \end{verbatim}
 
 Kemencengan distribusi ̄x menyusut kira-kira sebanding dengan 1/√n.
@@ -709,7 +709,7 @@ rata-rata waktu layarnya melebihi 5,5 jam?
 
 \begin{verbatim}
               SE                z      Peluang_CLT Peluang_simulasi 
-          0.5595           0.9180           0.1793           0.1805 
+          0.5688           0.8050           0.2104           0.2098 
 \end{verbatim}
 
 Perbandingan: peluang \textbf{seorang} mahasiswa (bukan rata-rata 40
@@ -722,7 +722,7 @@ orang) memiliki waktu layar di atas 5,5 jam jauh lebih besar:
 \end{Shaded}
 
 \begin{verbatim}
-[1] 0.35285
+[1] 0.35775
 \end{verbatim}
 
 Individu sangat bervariasi, tetapi \textbf{rata-rata} dari banyak
@@ -834,7 +834,7 @@ Karena σ biasanya tidak diketahui, SE \textbf{ditaksir} dengan s/√n
 
 \begin{longtable}[]{@{}rrr@{}}
 \caption{Rata-rata dari 2.000 sampel per n: SD stabil di sekitar sigma =
-3.54, SE mengecil}\tabularnewline
+3.6, SE mengecil}\tabularnewline
 \toprule\noalign{}
 n & Rata\_SD\_sampel & Rata\_SE\_taksiran \\
 \midrule\noalign{}
@@ -845,10 +845,10 @@ n & Rata\_SD\_sampel & Rata\_SE\_taksiran \\
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-10 & 3.357 & 1.062 \\
-40 & 3.489 & 0.552 \\
-160 & 3.531 & 0.279 \\
-640 & 3.539 & 0.140 \\
+10 & 3.414 & 1.079 \\
+40 & 3.555 & 0.562 \\
+160 & 3.586 & 0.283 \\
+640 & 3.595 & 0.142 \\
 \end{longtable}
 
 \subsection{Hukum Akar Kuadrat}\label{hukum-akar-kuadrat}
@@ -997,7 +997,7 @@ waktu layar seluruh mahasiswa.
 
 \begin{verbatim}
        n    x_bar        s       SE t_kritis      MoE    Bawah     Atas 
-  40.000    4.672    3.147    0.498    2.023    1.006    3.665    5.678 
+  40.000    4.133    2.755    0.436    2.023    0.881    3.252    5.014 
 \end{verbatim}
 
 \begin{Shaded}
@@ -1007,7 +1007,7 @@ waktu layar seluruh mahasiswa.
 \end{Shaded}
 
 \begin{verbatim}
-[1] 3.665108 5.677892
+[1] 3.251837 5.014163
 attr(,"conf.level")
 [1] 0.95
 \end{verbatim}
